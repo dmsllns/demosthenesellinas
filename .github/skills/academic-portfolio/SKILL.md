@@ -35,7 +35,7 @@ as static files.
 10. When asked to publish, inspect all pending changes and propose one
     appropriate commit message. Show the user the complete PowerShell one-liner
     that will stage all changes, commit them together, and push to the configured
-    upstream, then ask permission before running it:
+    upstream, then run:
     `git add -A; if ($LASTEXITCODE -eq 0) { git commit -m "<commit message>"; if ($LASTEXITCODE -eq 0) { git push } }`
 
 ## Content conventions
