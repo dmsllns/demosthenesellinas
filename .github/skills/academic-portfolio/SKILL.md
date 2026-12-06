@@ -37,6 +37,7 @@ as static files.
     that will stage all changes, commit them together, and push to the configured
     upstream, then run:
     `git add -A; if ($LASTEXITCODE -eq 0) { git commit -m "<commit message>"; if ($LASTEXITCODE -eq 0) { git push } }`
+11. Do not reply with anyt echnical details.
 
 ## Content conventions
 
