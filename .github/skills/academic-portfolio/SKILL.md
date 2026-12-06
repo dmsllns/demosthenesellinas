@@ -27,6 +27,11 @@ as static files.
 7. Use relative paths for local files so the site works from a file server.
 8. Verify that navigation targets and local assets resolve. If browser tools
    are available, preview the page at desktop and narrow viewport widths.
+9. When asked to preview the site, start a live-reload server from the project
+   root, assuming Python and `livereload` are installed:
+   `py -c "from livereload import Server; s=Server(); s.watch('*.html'); s.watch('*.css'); s.serve(root='.', port=5500)"`
+   Keep the server running and launch `http://127.0.0.1:5500` in the browser
+   as the preview URL.
 
 ## Content conventions
 
