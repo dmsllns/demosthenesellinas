@@ -32,6 +32,11 @@ as static files.
    `py -c "from livereload import Server; s=Server(); s.watch('*.html'); s.watch('*.css'); s.serve(root='.', port=5500)"`
    Keep the server running and launch `http://127.0.0.1:5500` in the browser
    as the preview URL.
+10. When asked to publish, inspect all pending changes and propose one
+    appropriate commit message. Show the user the complete PowerShell one-liner
+    that will stage all changes, commit them together, and push to the configured
+    upstream, then ask permission before running it:
+    `git add -A; if ($LASTEXITCODE -eq 0) { git commit -m "<commit message>"; if ($LASTEXITCODE -eq 0) { git push } }`
 
 ## Content conventions
 
